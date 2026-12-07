@@ -1,3 +1,11 @@
+## Research fork
+
+Budgeted free energy network design with exact and greedy variance reduction. [Read the extension guide](cinnabar/NETWORK_DESIGN.md) for the method, runnable examples and limitations.
+
+This is a downstream fork of [OpenFreeEnergy/cinnabar](https://github.com/OpenFreeEnergy/cinnabar) based on [revision fdd8a78d](https://github.com/OpenFreeEnergy/cinnabar/commit/fdd8a78d1f0a32f71f9da987ccb55ecfa51b836b). The extension was developed with AI assistance. The upstream project retains its authorship and license. Changes here have not been reviewed or endorsed by upstream maintainers.
+
+---
+
 [![Logo](https://img.shields.io/badge/OSMF-OpenFreeEnergy-%23002f4a)](https://openfree.energy/)
 [![build](https://github.com/OpenFreeEnergy/cinnabar/actions/workflows/ci.yml/badge.svg)](https://github.com/OpenFreeEnergy/cinnabar/actions/workflows/ci.yml)
 [![coverage](https://codecov.io/gh/OpenFreeEnergy/cinnabar/branch/main/graph/badge.svg)](https://codecov.io/gh/OpenFreeEnergy/cinnabar/main)

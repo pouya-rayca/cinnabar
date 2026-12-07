@@ -1,0 +1,16 @@
+{
+  "observed": [
+    {"a":"A","b":"B","sigma":0.2},
+    {"a":"B","b":"C","sigma":0.3},
+    {"a":"C","b":"D","sigma":0.5}
+  ],
+  "candidates": [
+    {"name":"AD","a":"A","b":"D","sigma":0.18,"cost":5},
+    {"name":"BD","a":"B","b":"D","sigma":0.27,"cost":3},
+    {"name":"CD-repeat","a":"C","b":"D","sigma":0.30,"cost":2},
+    {"name":"AC","a":"A","b":"C","sigma":0.2,"cost":3}
+  ],
+  "targets":[{"a":"A","b":"D","weight":3},{"a":"A","b":"C","weight":1}],
+  "budget":5,
+  "exact":true
+}

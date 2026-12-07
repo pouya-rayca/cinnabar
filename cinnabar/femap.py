@@ -949,6 +949,26 @@ class FEMap:
             fig.savefig(filename, bbox_inches="tight", dpi=300)
         plt.close(fig)
 
+    def plan_measurements(self, candidates, targets, budget, *, source=None, anchor=None, exact=False):
+        """Plan additional relative calculations for a set of weighted contrasts.
+
+        Supply Candidate and Contrast objects from cinnabar.design. Candidate
+        standard deviations must use kcal/mol. Only computational relative
+        measurements enter the design. Select a single source when different
+        estimators reuse observations. Labels must be strings.
+        """
+        from cinnabar.design import NetworkDesign, Observation
+
+        observed = []
+        for m in self:
+            if not m.computational or isinstance(m.labelA, ReferenceState) or isinstance(m.labelB, ReferenceState):
+                continue
+            if source is not None and m.source != source:
+                continue
+            observed.append(Observation(m.labelA, m.labelB, float(m.uncertainty.to(_kcalpm).m)))
+        network = NetworkDesign(observed, candidates, targets, anchor=anchor)
+        return network.frontier(budget)[-1] if exact else network.greedy(budget)
+
     def get_cycle_closure_dataframe(self, max_cycle_length: int = 5) -> pd.DataFrame:
         """
         Calculate cycle closure errors for all cycles in the network.
