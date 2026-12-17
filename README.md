@@ -1,4 +1,10 @@
-## Research fork
+# Budgeted network design in Cinnabar
+
+**Research fork** · [Reproduce the analysis](RESEARCH.md)
+
+## How accurate must a proposed calculation be to justify its cost?
+
+With five credits available, the exact design switches from a direct A–D calculation to two cheaper measurements as the assumed standard error rises from 0.30 to 0.36 kcal/mol.
 
 Budgeted free energy network design with exact and greedy variance reduction. [Read the extension guide](cinnabar/NETWORK_DESIGN.md) for the method, runnable examples and limitations.
 
