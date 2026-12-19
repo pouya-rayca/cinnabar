@@ -1,1 +1,5 @@
 cinnabar/_version.py export-subst
+
+# Normalize only the source files added by this fork.
+/cinnabar/design.py text eol=lf
+/cinnabar/tests/test_design.py text eol=lf
