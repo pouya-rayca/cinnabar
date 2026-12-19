@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398" role="img" aria-labelledby="title description">
+<title id="title">When a direct calculation loses its advantage</title>
+<desc id="description">The optimal design switches from the direct A–D edge to A–C plus a repeat of C–D between forecast standard errors of 0.30 and 0.36.</desc>
+<rect width="960" height="398" rx="16" fill="#faf7f0"/>
+<text x="34" y="46" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">When a direct calculation loses its advantage</text>
+<text x="36" y="80" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="start">Weighted variance</text>
+<line x1="118" y1="280" x2="903" y2="280" stroke="#cedbe3" stroke-width="1"/>
+<text x="101" y="285" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="end">0.03</text>
+<line x1="118" y1="222" x2="903" y2="222" stroke="#cedbe3" stroke-width="1"/>
+<text x="101" y="227" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="end">0.05</text>
+<line x1="118" y1="164" x2="903" y2="164" stroke="#cedbe3" stroke-width="1"/>
+<text x="101" y="169" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="end">0.07</text>
+<line x1="118" y1="106" x2="903" y2="106" stroke="#cedbe3" stroke-width="1"/>
+<text x="101" y="111" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="end">0.09</text>
+<line x1="145" y1="273.649" x2="290" y2="237.515" stroke="#465e70" stroke-width="2"/>
+<line x1="290" y1="237.515" x2="435" y2="191.956" stroke="#465e70" stroke-width="2"/>
+<line x1="435" y1="191.956" x2="580" y2="140.539" stroke="#465e70" stroke-width="2"/>
+<line x1="580" y1="140.539" x2="725" y2="134.362" stroke="#465e70" stroke-width="2"/>
+<line x1="725" y1="134.362" x2="870" y2="134.362" stroke="#465e70" stroke-width="2"/>
+<circle cx="145" cy="273.649" r="8" fill="#00786d"/>
+<text x="145" y="328" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">0.12</text>
+<circle cx="290" cy="237.515" r="8" fill="#00786d"/>
+<text x="290" y="328" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">0.18</text>
+<circle cx="435" cy="191.956" r="8" fill="#00786d"/>
+<text x="435" y="328" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">0.24</text>
+<circle cx="580" cy="140.539" r="8" fill="#00786d"/>
+<text x="580" y="328" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">0.30</text>
+<circle cx="725" cy="134.362" r="8" fill="#c14920"/>
+<text x="725" y="328" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">0.36</text>
+<circle cx="870" cy="134.362" r="8" fill="#c14920"/>
+<text x="870" y="328" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="middle">0.42</text>
+<circle cx="389" cy="75" r="6" fill="#00786d"/>
+<text x="404" y="81" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="550" text-anchor="start">Buy A–D</text>
+<circle cx="570" cy="75" r="6" fill="#c14920"/>
+<text x="585" y="81" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="550" text-anchor="start">Buy A–C and repeat C–D</text>
+<text x="670" y="185" fill="#c14920" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">0.08022</text>
+<text x="146" y="221" fill="#00786d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">0.03219</text>
+<line x1="34" y1="344" x2="926" y2="344" stroke="#cedbe3" stroke-width="1"/>
+<text x="34" y="377" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="start">Forecast standard error for A–D in kcal/mol   ·   five credits   ·   lower weighted variance is better</text>
+</svg>
